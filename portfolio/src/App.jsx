@@ -135,7 +135,7 @@ function App() {
             <h3 className="font-bold text-xl">Profile</h3>
             <hr />
             <h4 className="text-xl leading-loose font-bold">
-              I'm Batong Gevaise, a web developer that builds digital soulutions
+              I'm Batong Gevaise, a web developer that builds digital solutions
               for businesses.
               <br /> I don't just write code, I solve problems. I brigde the gap
               between design and technology, ensuring that every site I build is
